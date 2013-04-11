@@ -20,7 +20,7 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 
 ### Plugin Download
-[nexus-crowd-plugin-2.0.7-bundle.zip](http://patrickroumanoff.github.io/nexus-crowd-plugin/nexus-crowd-plugin-2.0.7-bundle.zip) 
+[nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.0.7-bundle.zip) 
 
 ### Plan for next iterations
 * use the REST API
