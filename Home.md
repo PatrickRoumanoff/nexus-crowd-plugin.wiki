@@ -20,7 +20,7 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 
 ### Plugin Download
-[nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/downloads/PatrickRoumanoff/nexus-crowd-plugin/nexus-crowd-plugin-2.0.4-bundle.zip) is the second release for Nexus 2.3.1 and Crowd 2.4.0 - This one is actually working for both Authentication and Authorisation.
+[nexus-crowd-plugin-2.0.7-bundle.zip](http://patrickroumanoff.github.io/nexus-crowd-plugin/nexus-crowd-plugin-2.0.7-bundle.zip) 
 
 ### Plan for next iterations
 * use the REST API
