@@ -8,7 +8,7 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
     <?xml version="1.0" encoding="UTF-8"?>
     <crowdConfiguration>
-      <crowdServerUrl>http://\[crowdhost\]:\[crowdport\]/crowd/</crowdServerUrl>
+      <crowdServerUrl>http://host:port/crowd/</crowdServerUrl>
       <applicationName>nexus</applicationName>
       <applicationPassword>SECRET</applicationPassword>
       <useGroups>true</useGroups>
