@@ -1,4 +1,4 @@
-### Welcome to Nexus-crowd-plugin.
+# Welcome to Nexus-crowd-plugin.
 This fork is to keep an up to date version of the nexus-crowd-plugin. With so many updates both on the nexus and crowd front, it's hard to keep track! And those two awesome products work so well together....
 
 ### Usage
@@ -6,13 +6,13 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 1. Create a file called `crowd-plugin.xml` under `sonatype-work/nexus/conf`
 
-`<?xml version="1.0" encoding="UTF-8"?>
-<crowdConfiguration>
-  <crowdServerUrl>http://[crowdhost]:[crowdport]/crowd/services/</crowdServerUrl>
-  <applicationName>nexus</applicationName>
-  <applicationPassword>SECRET</applicationPassword>
-  <useGroups>true</useGroups>
-</crowdConfiguration>`
+    <?xml version="1.0" encoding="UTF-8"?>
+    <crowdConfiguration>
+      <crowdServerUrl>http://[crowdhost]:[crowdport]/crowd/services/</crowdServerUrl>
+      <applicationName>nexus</applicationName>
+      <applicationPassword>SECRET</applicationPassword>
+      <useGroups>true</useGroups>
+    </crowdConfiguration>`
 
 1. unzip the bundle under `sonatype-work/nexus/plugin-repository`
 
@@ -23,12 +23,10 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 [nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.0.7-bundle.zip) 
 
 ### Plan for next iterations
-* use the REST API
 * use a properties file (instead of XML)
 * enable a group filter
 * provide a configuration UI
 * enable Single Sign On (SSO)
 
 ### Authors and Contributors
-@PatrickRoumanoff based on initial work by @justinedelson from @sonatype
-
+@PatrickRoumanoff and @flopma based on initial work by @justinedelson from @sonatype
