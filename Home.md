@@ -6,14 +6,14 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 1. Create a file called `crowd-plugin.xml` under `sonatype-work/nexus/conf`
 
-`    <?xml version="1.0" encoding="UTF-8"?>
+    <?xml version="1.0" encoding="UTF-8"?>
     <crowdConfiguration>
-      <crowdServerUrl>http://[crowdhost]:[crowdport]/crowd/services/</crowdServerUrl>
+      <crowdServerUrl>http://\[crowdhost\]:\[crowdport\]/crowd/</crowdServerUrl>
       <applicationName>nexus</applicationName>
       <applicationPassword>SECRET</applicationPassword>
       <useGroups>true</useGroups>
     </crowdConfiguration>
-`
+
 1. unzip the bundle under `sonatype-work/nexus/plugin-repository`
 
 1. Start Nexus and use the Administration->Server panel to add `OSS Crowd Authentication Realm` to the list of active realms.
