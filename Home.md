@@ -7,11 +7,17 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 1. Create a file called `crowd-plugin.xml` under `sonatype-work/nexus/conf`
 
 `    <?xml version="1.0" encoding="UTF-8"?>`
+
 `    <crowdConfiguration>`
+
 `      <crowdServerUrl>http://host:port/crowd/</crowdServerUrl>`
+
 `      <applicationName>nexus</applicationName>`
+
 `      <applicationPassword>SECRET</applicationPassword>`
+
 `      <useGroups>true</useGroups>`
+
 `    </crowdConfiguration>`
 
 1. unzip the bundle under `sonatype-work/nexus/plugin-repository`
