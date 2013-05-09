@@ -16,8 +16,6 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 `      <applicationPassword>SECRET</applicationPassword>`
 
-`      <useGroups>true</useGroups>`
-
 `    </crowdConfiguration>`
 
 1. unzip the bundle under `sonatype-work/nexus/plugin-repository`
