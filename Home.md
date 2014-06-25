@@ -20,8 +20,9 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 
 ### Plugin Download
-* For nexus 2.7.x: [nexus-crowd-plugin-2.7.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.7.0-bundle.zip) 
-* For nexus before 2.7.x: [nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.0.7-bundle.zip) 
+* For nexus 2.7.x: [nexus-crowd-plugin-2.7.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.7.0-bundle.zip)
+* For nexus before 2.7.x: [nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.0.7-bundle.zip)
+* For nexus 2.8.x: [nexus-crowd-plugin-2.8.0-SNAPSHOT-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.8.0-SNAPSHOT-bundle.zip)
 
 Watch out for the confusing version numbers, version 2.7.0 is for nexus 2.7 and version 2.0.7 is for nexus before 2.7.
 
