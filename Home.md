@@ -1,7 +1,7 @@
 # Welcome to Nexus-crowd-plugin.
 This fork is to keep an up to date version of the nexus-crowd-plugin. With so many updates both on the nexus and crowd front, it's hard to keep track! And those two awesome products work so well together....
 
-## Usage for Nexus 3.0.x+
+## Usage for Nexus 3.0.x
 1. Add a `nexus` application to Crowd with a `SECRET` secret
 
 1. Create a file called `crowd-plugin.properties` under `NEXUS_HOME/etc`
@@ -52,7 +52,6 @@ crowdServerUrl=http://host:port/crowd/
 Watch out for the confusing version numbers, version 2.7.0 is for nexus 2.7 and version 2.0.7 is for nexus before 2.7.
 
 ## Plan for next iterations
-* use a properties file (instead of XML)
 * enable a group filter
 * provide a configuration UI
 * enable Single Sign On (SSO)
