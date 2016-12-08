@@ -50,7 +50,7 @@ crowdServerUrl=http://host:port/crowd/
 * For nexus 2.8.x: [nexus-crowd-plugin-2.8.1-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.8.1-bundle.zip)
 * For nexus 2.9.x: [nexus-crowd-plugin-2.9.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.9.0-bundle.zip)
 * For nexus 3.0.x: [nexus-crowd-plugin-3.0.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.0.0.jar)
-* For nexus 3.1.x: [nexus-crowd-plugin-3.0.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.1.0.jar)
+* For nexus 3.1.x: [nexus-crowd-plugin-3.1.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.1.0.jar)
 
 Watch out for the confusing version numbers, version 2.7.0 is for nexus 2.7 and version 2.0.7 is for nexus before 2.7.
 
