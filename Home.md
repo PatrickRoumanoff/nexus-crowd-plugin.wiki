@@ -5,7 +5,9 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 ### Usage for Nexus 3.x
 1. Add a `nexus` application to Crowd with a `SECRET` secret
 
-1. Create a file called `crowd-plugin.properties` under `NEXUS_HOME/etc`
+1. Look into the file `bin/nexus.vmoptions` to locate the value of parameter `karaf.etc`
+
+1. Create a file called `crowd-plugin.properties` under `<karaf.etc>` folder
     ```
 applicationName=nexus
 applicationPassword=SECRET
@@ -22,7 +24,7 @@ crowdServerUrl=http://host:port/crowd/
 
 1. Copy the bundle under `NEXUS_HOME/system/com/roumanoff/nexus/nexus-crowd-plugin/<version>/nexus-crowd-plugin-<version>.jar`
 
-1. Modify the file `NEXUS_HOME/etc/startup.properties` or `NEXUS_HOME/etc/karaf/startup.properties`, add the new line `mvn\:com.roumanoff.nexus/nexus-crowd-plugin/<version> = 101`
+1. Modify the file `<karaf.etc>/startup.properties`, add the new line `mvn\:com.roumanoff.nexus/nexus-crowd-plugin/<version> = 101`
 
 1. Start Nexus and use the Administration->Security->Realms page to add `OSS Crowd Authentication Realm` to the list of active realms (at the bottom so you can still use the admin account stored in Nexus DB for which you have changed the password, right ?).
 
