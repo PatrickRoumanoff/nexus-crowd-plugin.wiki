@@ -47,12 +47,13 @@ crowdServerUrl=http://host:port/crowd/
 1. Start Nexus and use the Administration->Server panel to add `OSS Crowd Authentication Realm` to the list of active realms.
 
 ## Plugin Download
+* For nexus 3.3.x: [nexus-crowd-plugin-3.3.1.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.3.1.jar)
+* For nexus 3.1.x: [nexus-crowd-plugin-3.1.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.1.0.jar)
+* For nexus 3.0.x: [nexus-crowd-plugin-3.0.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.0.0.jar)
+* For nexus 2.9.x: [nexus-crowd-plugin-2.9.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.9.0-bundle.zip)
+* For nexus 2.8.x: [nexus-crowd-plugin-2.8.1-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.8.1-bundle.zip)
 * For nexus 2.7.x: [nexus-crowd-plugin-2.7.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.7.0-bundle.zip)
 * For nexus before 2.7.x: [nexus-crowd-plugin-2.0.7-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.0.7-bundle.zip)
-* For nexus 2.8.x: [nexus-crowd-plugin-2.8.1-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.8.1-bundle.zip)
-* For nexus 2.9.x: [nexus-crowd-plugin-2.9.0-bundle.zip](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-2.9.0-bundle.zip)
-* For nexus 3.0.x: [nexus-crowd-plugin-3.0.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.0.0.jar)
-* For nexus 3.1.x: [nexus-crowd-plugin-3.1.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/wiki/nexus-crowd-plugin-3.1.0.jar)
 
 Watch out for the confusing version numbers, version 2.7.0 is for nexus 2.7 and version 2.0.7 is for nexus before 2.7.
 
