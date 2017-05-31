@@ -9,9 +9,9 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 1. Create a file called `crowd-plugin.properties` under `<karaf.etc>` folder
     ```
-applicationName=nexus
-applicationPassword=SECRET
-crowdServerUrl=http://host:port/crowd/
+    applicationName=nexus
+    applicationPassword=SECRET
+    crowdServerUrl=http://host:port/crowd/
     ```
     You can also use the following properties
     * cacheTTL (value is seconds; default value is 3600 seconds)
@@ -34,12 +34,12 @@ crowdServerUrl=http://host:port/crowd/
 
 1. Create a file called `crowd-plugin.xml` under `sonatype-work/nexus/conf`
     ```
-<?xml version="1.0" encoding="UTF-8"?>
-<crowdConfiguration>
-  <crowdServerUrl>http://host:port/crowd/</crowdServerUrl>
-  <applicationName>nexus</applicationName>
-  <applicationPassword>SECRET</applicationPassword>
-</crowdConfiguration>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <crowdConfiguration>
+      <crowdServerUrl>http://host:port/crowd/</crowdServerUrl>
+      <applicationName>nexus</applicationName>
+      <applicationPassword>SECRET</applicationPassword>
+    </crowdConfiguration>
     ```
 
 1. unzip the bundle under `sonatype-work/nexus/plugin-repository`
