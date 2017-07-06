@@ -3,6 +3,8 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 
 ## Setup
 ### Usage for Nexus 3.x
+#### Prerequisite: Maven must be installed on the system in order to proceed (useful for Docker containers)
+
 1. Add a `nexus` application to Crowd with a `SECRET` secret
 
 1. Look into the file `bin/nexus.vmoptions` to locate the value of parameter `karaf.etc`
