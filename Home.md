@@ -49,6 +49,7 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 1. Start Nexus and use the Administration->Server panel to add `OSS Crowd Authentication Realm` to the list of active realms.
 
 ## Plugin Download
+* For nexus 3.56.x: [nexus-crowd-plugin-3.56.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.56.0/nexus-crowd-plugin-3.56.0.jar)
 * For nexus 3.52.x: [nexus-crowd-plugin-3.52.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.52.0/nexus-crowd-plugin-3.52.0.jar)
 * For nexus 3.48.x: [nexus-crowd-plugin-3.48.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.48.0/nexus-crowd-plugin-3.48.0.jar)
 * For nexus 3.38.x: [nexus-crowd-plugin-3.38.1.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.38.1/nexus-crowd-plugin-3.38.1.jar)
