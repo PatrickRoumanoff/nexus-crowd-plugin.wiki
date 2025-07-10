@@ -24,9 +24,15 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
     * httpProxyUsername
     * httpProxyPassword
 
-1. Copy the bundle under `NEXUS_HOME/system/com/roumanoff/nexus/nexus-crowd-plugin/<version>/nexus-crowd-plugin-<version>.jar`
+1. if deploying on Nexus under 3.81.x
 
-1. Modify the file `<karaf.etc>/startup.properties`, add the new line `mvn\:com.roumanoff.nexus/nexus-crowd-plugin/<version> = 200`
+    1. Copy the bundle under `NEXUS_HOME/system/com/roumanoff/nexus/nexus-crowd-plugin/<version>/nexus-crowd-plugin-<version>.jar`  
+    1. Modify the file `<karaf.etc>/startup.properties`, add the new line `mvn\:com.roumanoff.nexus/nexus-crowd-plugin/<version> = 200`
+
+1. if deploying on Nexus >= 3.81.x
+
+    1. Inject the JAR `nexus-crowd-plugin-<version>.jar` into the Nexus Repository JAR found in the `/bin/` folder.  
+Store the plugin JAR inside the Nexus JAR at location `/BOOT-INF/lib/`
 
 1. Start Nexus and use the Administration->Security->Realms page to add `OSS Crowd Authentication Realm` to the list of active realms (at the bottom so you can still use the admin account stored in Nexus DB for which you have changed the password, right ?).
 
@@ -49,6 +55,7 @@ This fork is to keep an up to date version of the nexus-crowd-plugin. With so ma
 1. Start Nexus and use the Administration->Server panel to add `OSS Crowd Authentication Realm` to the list of active realms.
 
 ## Plugin Download
+* For nexus 3.81.x: [nexus-crowd-plugin-3.81.1.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.81.1/nexus-crowd-plugin-3.81.1.jar)
 * For nexus 3.56.x: [nexus-crowd-plugin-3.56.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.56.0/nexus-crowd-plugin-3.56.0.jar)
 * For nexus 3.52.x: [nexus-crowd-plugin-3.52.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.52.0/nexus-crowd-plugin-3.52.0.jar)
 * For nexus 3.48.x: [nexus-crowd-plugin-3.48.0.jar](https://github.com/PatrickRoumanoff/nexus-crowd-plugin/releases/download/nexus-crowd-plugin-3.48.0/nexus-crowd-plugin-3.48.0.jar)
